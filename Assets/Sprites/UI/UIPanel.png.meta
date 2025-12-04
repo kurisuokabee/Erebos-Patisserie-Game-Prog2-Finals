@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: 51ea25bcf525d93448305c9c272dd98d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3490183709258409580
+    second: UIPanel_0
+  - first:
+      213: -1234871073336350323
+    second: UIPanel_1
+  - first:
+      213: 157018643348623359
+    second: UIPanel_2
+  - first:
+      213: -4613416600304981275
+    second: UIPanel_3
+  - first:
+      213: 5383458772857323950
+    second: UIPanel_4
+  - first:
+      213: -9132787761805241055
+    second: UIPanel_5
+  - first:
+      213: -8120572310177111529
+    second: UIPanel_6
+  - first:
+      213: -8199660056711254649
+    second: UIPanel_7
+  - first:
+      213: 7050449312495608592
+    second: UIPanel_8
+  - first:
+      213: 6883077211774422812
+    second: UIPanel_9
+  - first:
+      213: 1658539748075800371
+    second: UIPanel_10
+  - first:
+      213: -2266606523334511640
+    second: UIPanel_11
+  - first:
+      213: -2888071547214226461
+    second: UIPanel_12
+  - first:
+      213: 3587372645297588158
+    second: UIPanel_13
+  - first:
+      213: 3747500880232637647
+    second: UIPanel_14
+  - first:
+      213: 806089404165340256
+    second: UIPanel_15
+  - first:
+      213: 4279813107414982124
+    second: UIPanel_16
+  - first:
+      213: -4809664518893902448
+    second: UIPanel_17
+  - first:
+      213: 6000878415304441500
+    second: UIPanel_18
+  - first:
+      213: -7748964900240489452
+    second: UIPanel_19
+  - first:
+      213: 6458624497269684007
+    second: UIPanel_20
+  - first:
+      213: -1270903992173354082
+    second: UIPanel_21
+  - first:
+      213: 125524799995977625
+    second: UIPanel_22
+  - first:
+      213: -6701859145650474816
+    second: UIPanel_23
+  - first:
+      213: -616367344400171157
+    second: UIPanel_24
+  - first:
+      213: 3709298213861874062
+    second: UIPanel_25
+  - first:
+      213: -9015967461531113385
+    second: UIPanel_26
+  - first:
+      213: 3393012320331838414
+    second: UIPanel_27
+  - first:
+      213: -6445690124097835758
+    second: UIPanel_28
+  - first:
+      213: 1926141098124597830
+    second: UIPanel_29
+  - first:
+      213: 9032506044064313832
+    second: UIPanel_30
+  - first:
+      213: 193557648160304295
+    second: UIPanel_31
+  - first:
+      213: 7055559503104743462
+    second: UIPanel_32
+  - first:
+      213: -5398815866217761152
+    second: UIPanel_33
+  - first:
+      213: -5686371115548358642
+    second: UIPanel_34
+  - first:
+      213: 3997633508913507924
+    second: UIPanel_35
+  - first:
+      213: 721423224946683363
+    second: UIPanel_36
+  - first:
+      213: 844976627771204273
+    second: UIPanel_37
+  - first:
+      213: -1237863671155585644
+    second: UIPanel_38
+  - first:
+      213: 7596374334045486190
+    second: UIPanel_39
+  - first:
+      213: 3801574468212045485
+    second: UIPanel_40
+  - first:
+      213: -6572674943179149066
+    second: UIPanel_41
+  - first:
+      213: -4185432047778368871
+    second: UIPanel_42
+  - first:
+      213: -1871311193703705784
+    second: UIPanel_43
+  - first:
+      213: -3336781646970460420
+    second: UIPanel_44
+  - first:
+      213: 8259891732919959768
+    second: UIPanel_45
+  - first:
+      213: 5518544927423115775
+    second: UIPanel_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UIPanel_0
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 925
+        width: 27
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4991cc08860609fc0800000000000000
+      internalID: -3490183709258409580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_1
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 995
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89a16a2d4bdcdee0800000000000000
+      internalID: -1234871073336350323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_2
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 988
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff88ebcf97dd2200800000000000000
+      internalID: 157018643348623359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_3
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 967
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea6ee18b0ad9ffb0800000000000000
+      internalID: -4613416600304981275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_4
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 953
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea10f1b2b33e5ba40800000000000000
+      internalID: 5383458772857323950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 936
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12550901be1d14180800000000000000
+      internalID: -9132787761805241055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_6
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 931
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712250f228eed4f80800000000000000
+      internalID: -8120572310177111529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_7
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 922
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d24c04f94f43e80800000000000000
+      internalID: -8199660056711254649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_8
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 920
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013a23a7b4a38d160800000000000000
+      internalID: 7050449312495608592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 885
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f8669814a958f50800000000000000
+      internalID: 6883077211774422812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_10
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 962
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3378ce11d11540710800000000000000
+      internalID: 1658539748075800371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_11
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 949
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3301340656b80e0800000000000000
+      internalID: -2266606523334511640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_12
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 899
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb126eba328be7d0800000000000000
+      internalID: -2888071547214226461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_13
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 885
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb78ae70a68e8c130800000000000000
+      internalID: 3587372645297588158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 889
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4eab9023cc10430800000000000000
+      internalID: 3747500880232637647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_15
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 863
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c3b70da0ecf2b00800000000000000
+      internalID: 806089404165340256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_16
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 849
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedd7848853f46b30800000000000000
+      internalID: 4279813107414982124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_17
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 864
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095678e4a93a04db0800000000000000
+      internalID: -4809664518893902448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_18
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 840
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9eb78cef17674350800000000000000
+      internalID: 6000878415304441500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_19
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 812
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4140230aa75267490800000000000000
+      internalID: -7748964900240489452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_20
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 804
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7273561d2c4a1a950800000000000000
+      internalID: 6458624497269684007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_21
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 799
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93a1ea7d87dc5ee0800000000000000
+      internalID: -1270903992173354082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_22
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 777
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f134af324fdb100800000000000000
+      internalID: 125524799995977625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_23
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 772
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0fcc07d963ef2a0800000000000000
+      internalID: -6701859145650474816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_24
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 769
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f70e97a293277f0800000000000000
+      internalID: -616367344400171157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_25
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 762
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e895a33a2131a7330800000000000000
+      internalID: 3709298213861874062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_26
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 753
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75825f4cc59d0e280800000000000000
+      internalID: -9015967461531113385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_27
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 760
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec337e77ab6661f20800000000000000
+      internalID: 3393012320331838414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_28
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 756
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21da7ec9bfe4c86a0800000000000000
+      internalID: -6445690124097835758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_29
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 734
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a5ff4af170bba10800000000000000
+      internalID: 1926141098124597830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_30
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 738
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1b50c0468e95d70800000000000000
+      internalID: 9032506044064313832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_31
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 727
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aca72ec7a7afa200800000000000000
+      internalID: 193557648160304295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_32
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 716
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62890327cf16ae160800000000000000
+      internalID: 7055559503104743462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_33
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 712
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086f856e29d8315b0800000000000000
+      internalID: -5398815866217761152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_34
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 690
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08c2bc1993f511b0800000000000000
+      internalID: -5686371115548358642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_35
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 702
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45eecf8fe727a7730800000000000000
+      internalID: 3997633508913507924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_36
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 682
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ede9afc992030a00800000000000000
+      internalID: 721423224946683363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_37
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 666
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b26fcd14c5f9bb00800000000000000
+      internalID: 844976627771204273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_38
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 651
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d0960bc8932dee0800000000000000
+      internalID: -1237863671155585644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_39
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 626
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cfca1a53ebb6960800000000000000
+      internalID: 7596374334045486190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_40
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 627
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da639f456d7e1c430800000000000000
+      internalID: 3801574468212045485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_41
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 611
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f032b376fa29c4a0800000000000000
+      internalID: -6572674943179149066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_42
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 603
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99272a85abb5ae5c0800000000000000
+      internalID: -4185432047778368871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_43
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 595
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843141b4264c706e0800000000000000
+      internalID: -1871311193703705784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_44
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 588
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6684765ce51b1d0800000000000000
+      internalID: -3336781646970460420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_45
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 579
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d041efa4c701a270800000000000000
+      internalID: 8259891732919959768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UIPanel_46
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 566
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1b61c7f5fc59c40800000000000000
+      internalID: 5518544927423115775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UIPanel_0: -3490183709258409580
+      UIPanel_1: -1234871073336350323
+      UIPanel_10: 1658539748075800371
+      UIPanel_11: -2266606523334511640
+      UIPanel_12: -2888071547214226461
+      UIPanel_13: 3587372645297588158
+      UIPanel_14: 3747500880232637647
+      UIPanel_15: 806089404165340256
+      UIPanel_16: 4279813107414982124
+      UIPanel_17: -4809664518893902448
+      UIPanel_18: 6000878415304441500
+      UIPanel_19: -7748964900240489452
+      UIPanel_2: 157018643348623359
+      UIPanel_20: 6458624497269684007
+      UIPanel_21: -1270903992173354082
+      UIPanel_22: 125524799995977625
+      UIPanel_23: -6701859145650474816
+      UIPanel_24: -616367344400171157
+      UIPanel_25: 3709298213861874062
+      UIPanel_26: -9015967461531113385
+      UIPanel_27: 3393012320331838414
+      UIPanel_28: -6445690124097835758
+      UIPanel_29: 1926141098124597830
+      UIPanel_3: -4613416600304981275
+      UIPanel_30: 9032506044064313832
+      UIPanel_31: 193557648160304295
+      UIPanel_32: 7055559503104743462
+      UIPanel_33: -5398815866217761152
+      UIPanel_34: -5686371115548358642
+      UIPanel_35: 3997633508913507924
+      UIPanel_36: 721423224946683363
+      UIPanel_37: 844976627771204273
+      UIPanel_38: -1237863671155585644
+      UIPanel_39: 7596374334045486190
+      UIPanel_4: 5383458772857323950
+      UIPanel_40: 3801574468212045485
+      UIPanel_41: -6572674943179149066
+      UIPanel_42: -4185432047778368871
+      UIPanel_43: -1871311193703705784
+      UIPanel_44: -3336781646970460420
+      UIPanel_45: 8259891732919959768
+      UIPanel_46: 5518544927423115775
+      UIPanel_5: -9132787761805241055
+      UIPanel_6: -8120572310177111529
+      UIPanel_7: -8199660056711254649
+      UIPanel_8: 7050449312495608592
+      UIPanel_9: 6883077211774422812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
